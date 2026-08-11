@@ -1,0 +1,21 @@
+# 环境变量
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+*.log
+memory_store.json
+temp_tool_outputs/
